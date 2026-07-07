@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OYO Official Style Premium Clone</title>
+    <!-- Tailwind Engine for Industry Level Layout -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 overflow-x-hidden">
+
+    <!-- 1. Top Mini Navigation (Official OYO Bar) -->
+    <div class="bg-gray-100 text-xs text-gray-600 border-b border-gray-200 hidden md:block">
+        <div class="max-w-7xl mx-auto px-4 h-10 flex items-center justify-between">
+            <div class="flex space-x-4">
+                <span class="font-bold text-red-500">StayO Quality Global Stays</span>
+                <a href="#" class="hover:underline">Over 1,50,000+ Hotels</a>
+            </div>
+            <div class="flex space-x-6">
+                <a href="#" class="hover:text-black">English</a>
+                <a href="#" class="hover:text-black">List your property</a>
+                <a href="#" class="hover:text-black font-semibold">Support</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Main Professional Header -->
+    <header class="bg-white sticky top-0 z-40 border-b border-gray-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
+            <!-- Brand OYO Design -->
+            <div class="flex items-center space-x-1">
+                <span class="text-red-600 font-extrabold text-3xl tracking-tighter">OYO</span>
+                <span class="text-xs bg-gray-900 text-white font-bold px-1.5 py-0.5 rounded uppercase tracking-widest scale-75">Plus</span>
+            </div>
+            
+            <!-- Mid Menu Items -->
+            <div class="hidden lg:flex items-center space-x-8 text-sm font-medium text-gray-700">
+                <div class="flex items-center space-x-2 cursor-pointer hover:text-red-500">
+                    <span class="bg-amber-100 text-amber-700 p-1.5 rounded-full text-xs">💼</span>
+                    <div>
+                        <p class="font-bold leading-tight">OYO for Business</p>
+                        <p class="text-xs text-gray-400">Corporate hotel bookings</p>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-2 cursor-pointer hover:text-red-500">
+                    <span class="bg-red-100 text-red-700 p-1.5 rounded-full text-xs">🏠</span>
+                    <div>
+                        <p class="font-bold leading-tight">List your Property</p>
+                        <p class="text-xs text-gray-400">Start earning today</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA Auth Buttons -->
+            <div class="flex items-center space-x-4">
+                <button class="text-sm font-bold text-gray-800 hover:text-red-500">Login / Signup</button>
+                <button class="bg-red-500 hover:bg-red-600 text-white text-xs font-bold px-4 py-2 rounded transition shadow-sm">Become Member</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. Professional City Badge Selection Row (OYO Iconic Style) -->
+    <section class="bg-white border-b border-gray-200 py-3 overflow-x-auto no-scrollbar">
+        <div class="max-w-7xl mx-auto px-4 flex items-center space-x-8 md:justify-between text-sm font-semibold text-gray-600 whitespace-nowrap">
+            <div onclick="executeInstantSearch('Delhi')" class="flex items-center space-x-2 cursor-pointer group">
+                <img src="https://www.mistay.in/travel-blog/content/images/2021/07/Top-5-markets-to-go-for-in-Delhi-I-MiStay.jpeg" class="w-8 h-8 rounded-full object-cover group-hover:scale-110 transition border border-gray-200">
+                <span class="group-hover:text-red-500">Delhi</span>
+            </div>
+            <div onclick="executeInstantSearch('Mumbai')" class="flex items-center space-x-2 cursor-pointer group">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/af/GateWay_Of_India%2C_Mumbai_-_panoramio_%2842%29.jpg" class="w-8 h-8 rounded-full object-cover group-hover:scale-110 transition border border-gray-200">
+                <span class="group-hover:text-red-500">Mumbai</span>
+            </div>
+            <div onclick="executeInstantSearch('Goa')" class="flex items-center space-x-2 cursor-pointer group">
+                <img src="https://media.istockphoto.com/id/1497263035/photo/palm-trees-and-umbrella-in-tropical-sandy-beach-and-turquoise-ocean-in-paradise-island.jpg?s=612x612&w=0&k=20&c=dyWknfKLHI17oVqCkloUP2W-OaRFpcc31XT7_F4qocE=" class="w-8 h-8 rounded-full object-cover group-hover:scale-110 transition border border-gray-200">
+                <span class="group-hover:text-red-500">Goa</span>
+            </div>
+            <div onclick="executeInstantSearch('Bangalore')" class="flex items-center space-x-2 cursor-pointer group">
+                <img src="C:\Users\CCC\Desktop\Travel web.jpg" class="w-8 h-8 rounded-full object-cover group-hover:scale-110 transition border border-gray-200">
+                <span class="group-hover:text-red-500">Bangalore</span>
+            </div>
+            <span class="text-gray-300 hidden md:inline">|</span>
+            <a href="#" class="text-red-500 text-xs hover:underline">All Cities &rarr;</a>
+        </div>
+    </section>
+
+    <!-- 4. Hero Search Area -->
+    <section class="bg-slate-900 py-16 px-4 relative text-center text-white">
+        <div class="absolute inset-0 bg-cover bg-center opacity-30" style="background-image: url('https://images.stockcake.com/public/f/b/d/fbd7f071-6a28-41ba-9f3e-c02cf17744bc_large/elegant-hotel-lobby-stockcake.jpg');"></div>
+        <div class="relative max-w-5xl mx-auto z-10">
+            <h1 class="text-3xl md:text-5xl font-black tracking-tight mb-2">Find Quality Stays Everywhere</h1>
+            <p class="text-gray-300 text-sm md:text-base mb-8">India's top professional hotel network with premium amenities guaranteed.</p>
+            
+            <!-- Real Functional OYO Search Block -->
+            <div class="bg-white rounded-lg p-2 shadow-2xl flex flex-col lg:flex-row items-center text-gray-800 gap-2">
+                <div class="w-full lg:flex-1 text-left px-3 py-1">
+                    <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider block">City / Locality</span>
+                    <input id="city-input" type="text" placeholder="Search destinations..." class="w-full font-bold focus:outline-none text-gray-800 placeholder-gray-400 mt-0.5">
+                </div>
+                <div class="w-full lg:w-56 text-left px-3 py-1 border-t lg:border-t-0 lg:border-l border-gray-200">
+                    <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider block">Dates</span>
+                    <input type="text" value="Fri, 03 Jul - Sat, 04 Jul" class="w-full font-semibold focus:outline-none text-sm text-gray-700 mt-0.5 bg-transparent cursor-pointer">
+                </div>
+                <div class="w-full lg:w-48 text-left px-3 py-1 border-t lg:border-t-0 lg:border-l border-gray-200">
+                    <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider block">Rooms & Guests</span>
+                    <input type="text" value="1 Room, 2 Guests" class="w-full font-semibold focus:outline-none text-sm text-gray-700 mt-0.5 bg-transparent cursor-pointer">
+                </div>
+                <button onclick="triggerSearch()" class="w-full lg:w-auto bg-red-500 hover:bg-red-600 text-white font-extrabold px-10 py-3.5 rounded text-sm uppercase tracking-wide transition duration-150 shadow-md">
+                    Search
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Promo Banner Cards Section -->
+    <div class="max-w-7xl mx-auto px-4 mt-8 grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="bg-gradient-to-r from-red-500 to-rose-600 p-5 rounded-lg text-white flex justify-between items-center shadow-sm">
+            <div>
+                <span class="bg-white/20 text-xs uppercase px-2 py-0.5 rounded font-bold">Offer</span>
+                <h3 class="font-bold text-lg mt-1">Flat 50% Off on First Booking</h3>
+                <p class="text-xs text-red-100">Use Code: WELCOMEOYO</p>
+            </div>
+            <button class="bg-white text-red-600 font-bold text-xs px-4 py-2 rounded">Claim Now</button>
+        </div>
+        <div class="bg-slate-800 p-5 rounded-lg text-white flex justify-between items-center shadow-sm">
+            <div>
+                <span class="bg-white/20 text-xs uppercase px-2 py-0.5 rounded font-bold">Wizard member</span>
+                <h3 class="font-bold text-lg mt-1">Get Extra 10% Off on Stays</h3>
+                <p class="text-xs text-gray-400">Join exclusive luxury club benefits</p>
+            </div>
+            <button class="bg-red-500 text-white font-bold text-xs px-4 py-2 rounded">Explore</button>
+        </div>
+    </div>
+
+    <!-- 6. Grid Listings Cards -->
+    <main class="max-w-7xl mx-auto px-4 py-12">
+        <h2 class="text-2xl font-black mb-6">Popular StayO Premium Network Hotels</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            
+            <!-- Card 1 -->
+            <div class="bg-white rounded-lg overflow-hidden border border-gray-200 shadow-sm hover:shadow-md transition">
+                <img src="C:\Users\CCC\Desktop\Travel web.jpg" class="w-full h-48 object-cover" alt="Hotel">
+                <div class="p-4">
+                    <div class="flex items-center justify-between text-xs font-bold text-gray-400">
+                        <span class="text-red-500 font-extrabold">★ 4.6 Premium</span>
+                        <span>1,200 Ratings</span>
+                    </div>
+                    <h3 class="font-bold text-lg mt-1 text-gray-900 truncate">StayO Flagship Luxury Elite</h3>
+                    <p class="text-xs text-gray-500">Connaught Place, Central Delhi</p>
+                    <div class="mt-4 flex items-center justify-between">
+                        <div>
+                            <span class="text-xl font-black">₹2,399</span>
+                            <span class="text-xs text-gray-400 line-through">₹4,999</span>
+                        </div>
+                        <button onclick="triggerSearch()" class="bg-gray-900 text-white text-xs font-bold px-3 py-2 rounded hover:bg-red-500 transition">View Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-white rounded-lg overflow-hidden border border-gray-200 shadow-sm hover:shadow-md transition">
+                <img src="https://www.dowsingandreynolds.com/wp-content/uploads/2024/06/robinsroost_renovation-1.webp" class="w-full h-48 object-cover" alt="Hotel">
+                <div class="p-4">
+                    <div class="flex items-center justify-between text-xs font-bold text-gray-400">
+                        <span class="text-red-500 font-extrabold">★ 4.2 Top Rated</span>
+                        <span>640 Ratings</span>
+                    </div>
+                    <h3 class="font-bold text-lg mt-1 text-gray-900 truncate">StayO Townhouse Comfort</h3>
+                    <p class="text-xs text-gray-500">Andheri West, Mumbai Metro</p>
+                    <div class="mt-4 flex items-center justify-between">
+                        <div>
+                            <span class="text-xl font-black">₹1,899</span>
+                            <span class="text-xs text-gray-400 line-through">₹3,500</span>
+                        </div>
+                        <button onclick="triggerSearch()" class="bg-gray-900 text-white text-xs font-bold px-3 py-2 rounded hover:bg-red-500 transition">View Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-white rounded-lg overflow-hidden border border-gray-200 shadow-sm hover:shadow-md transition">
+                <img src="https://images.stockcake.com/public/f/b/d/fbd7f071-6a28-41ba-9f3e-c02cf17744bc_large/elegant-hotel-lobby-stockcake.jpg" class="w-full h-48 object-cover" alt="Hotel">
+                <div class="p-4">
+                    <div class="flex items-center justify-between text-xs font-bold text-gray-400">
+                        <span class="text-red-500 font-extrabold">★ 4.8 Executive</span>
+                        <span>2,100 Ratings</span>
+                    </div>
+                    <h3 class="font-bold text-lg mt-1 text-gray-900 truncate">StayO Signature Corporate Grand</h3>
+                    <p class="text-xs text-gray-500">Electronic City, Bangalore</p>
+                    <div class="mt-4 flex items-center justify-between">
+                        <div>
+                            <span class="text-xl font-black">₹3,400</span>
+                            <span class="text-xs text-gray-400 line-through">₹7,000</span>
+                        </div>
+                        <button onclick="triggerSearch()" class="bg-gray-900 text-white text-xs font-bold px-3 py-2 rounded hover:bg-red-500 transition">View Details</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- 7. Heavy Professional OYO-Style Search Results Dashboard Overlay -->
+    <div id="search-dashboard" class="fixed inset-0 bg-gray-50 z-50 hidden overflow-y-auto transform translate-y-full transition-transform duration-300">
+        <!-- Dashboard Filter Nav Bar -->
+        <div class="bg-white border-b border-gray-200 sticky top-0 shadow-sm z-10">
+            <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
+                <div class="flex items-center space-x-4">
+                    <button onclick="closeDashboard()" class="text-2xl font-bold text-gray-600 hover:text-black">&larr;</button>
+                    <div>
+                        <h3 class="font-extrabold text-lg text-gray-900">Hotels in <span id="current-search-city" class="text-red-500">Selected Location</span></h3>
+                        <p class="text-xs text-gray-400">Showing matches with AC, Free Wi-Fi, Breakfast options</p>
+                    </div>
+                </div>
+                <button onclick="closeDashboard()" class="border border-red-500 text-red-500 text-xs font-bold px-4 py-2 rounded hover:bg-red-50 transition">Modify Filter</button>
+            </div>
+            <!-- Quick Filters Line -->
+            <div class="bg-gray-50 border-t border-gray-100 py-2 px-4 hidden md:block">
+                <div class="max-w-7xl mx-auto flex space-x-3 text-xs font-medium text-gray-600">
+                    <span class="bg-white px-3 py-1 rounded-full border border-gray-200 cursor-pointer hover:border-black">Price: Low to High</span>
+                    <span class="bg-white px-3 py-1 rounded-full border border-gray-200 cursor-pointer hover:border-black">Free Cancellation</span>
+                    <span class="bg-white px-3 py-1 rounded-full border border-gray-200 cursor-pointer hover:border-black">Guest Rating 4+</span>
+                    <span class="bg-white px-3 py-1 rounded-full border border-gray-200 cursor-pointer hover:border-black">OYO Welcomes Couples</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Luxury Multi-Image Product Gallery Grid Block -->
+        <div class="max-w-5xl mx-auto p-4 md:py-8 space-y-6">
+            
+            <!-- Heavy Result Item 1 -->
+            <div class="bg-white rounded-xl overflow-hidden border border-gray-200 shadow-sm flex flex-col md:flex-row">
+                <!-- Multi Image Gallery Mock Side -->
+                <div class="w-full md:w-80 h-64 md:h-auto bg-gray-900 relative flex flex-col justify-between">
+                    <img id="primary-img-1" src="https://image.made-in-china.com/2f0j00lgNkadRWhhbr/White-Linen-Fabric-Headboard-Minimalist-Design-Double-Bed-Queen-King-Hotel-Bedroom-Furniture-Set.webp" class="w-full h-full object-cover absolute inset-0 opacity-90 transition-all duration-300" alt="Room View">
+                    <div class="relative p-2 flex justify-between w-full z-10">
+                        <span class="bg-green-600 text-white text-[10px] font-bold px-2 py-0.5 rounded">Free Breakfast</span>
+                    </div>
+                    <!-- Micro Multi-photo selectors to view bedroom/washroom -->
+                    <div class="relative p-2 flex space-x-2 w-full z-10 bg-gradient-to-t from-black/80 to-transparent">
+                        <div onclick="swapImage('primary-img-1', 'https://image.made-in-china.com/2f0j00lgNkadRWhhbr/White-Linen-Fabric-Headboard-Minimalist-Design-Double-Bed-Queen-King-Hotel-Bedroom-Furniture-Set.webp')" class="w-10 h-10 border-2 border-white rounded overflow-hidden cursor-pointer">
+                            <img src="https://image.made-in-china.com/2f0j00lgNkadRWhhbr/White-Linen-Fabric-Headboard-Minimalist-Design-Double-Bed-Queen-King-Hotel-Bedroom-Furniture-Set.webp" class="w-full h-full object-cover">
+                        </div>
+                        <div onclick="swapImage('primary-img-1', 'https://cdn.mos.cms.futurecdn.net/v2/t:0,l:350,cw:900,ch:900,q:80,w:900/cRdJv7zaVajebabs2J4rJ8.jpg')" class="w-10 h-10 border border-transparent rounded overflow-hidden cursor-pointer hover:border-white">
+                            <img src="https://cdn.mos.cms.futurecdn.net/v2/t:0,l:350,cw:900,ch:900,q:80,w:900/cRdJv7zaVajebabs2J4rJ8.jpg" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+                <!-- Details Info Side -->
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between">
+                            <h4 class="font-extrabold text-xl text-gray-900">StayO Premium Townhouse Elite</h4>
+                            <span class="bg-green-100 text-green-700 text-xs font-bold px-2 py-1 rounded">★ 4.5 Exceptional</span>
+                        </div>
+                        <p class="text-xs text-gray-500 mt-1">Prime Location Hub &bull; 2.1 km from Center Station</p>
+                        <div class="mt-4 space-y-1 text-xs text-gray-600">
+                            <p>✓ Sanitized Rooms &bull; Free High-Speed Wi-Fi</p>
+                            <p>✓ Air Conditioning &bull; LED TV with Cable</p>
+                        </div>
+                    </div>
+                    <div class="flex items-end justify-between border-t border-gray-100 pt-4 mt-6">
+                        <div>
+                            <div class="flex items-baseline space-x-2">
+                                <span class="text-3xl font-black text-gray-900">₹2,199</span>
+                                <span class="text-sm text-gray-400 line-through">₹4,800</span>
+                            </div>
+                            <p class="text-[10px] text-gray-400">+ ₹240 taxes & fees</p>
+                        </div>
+                        <button class="bg-red-500 hover:bg-red-600 text-white font-bold text-sm px-6 py-3 rounded tracking-wide shadow transition">Instant Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Heavy Result Item 2 -->
+            <div class="bg-white
